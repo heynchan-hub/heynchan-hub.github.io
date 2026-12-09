@@ -1,11 +1,82 @@
 <!DOCTYPE html>
-<html>
+<html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <title>Heynchan Photography</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>작가 이름 | Portrait and Conference Photography</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500&family=Noto+Serif+KR:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-<body style="font-family: sans-serif; text-align: center; padding-top: 100px;">
-  <h1>Portrait & Conference Photography</h1>
-  <p>인물 사진 및 세미나·학회 촬영 포트폴리오 준비 중입니다.</p>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="logo" href="index.html">작가 이름</a>
+    <nav>
+      <a href="portrait.html">인물</a>
+      <a href="conference.html">컨퍼런스</a>
+      <a href="#about">소개</a>
+      <a href="#contact">문의</a>
+    </nav>
+  </header>
+
+  <div class="split">
+    <a href="portrait.html">
+      <img src="images/hero-portrait.jpg" alt="인물 사진">
+      <div class="label"><h2>인물</h2><p>프로필 · 스냅 · 흑백</p></div>
+    </a>
+    <a href="conference.html">
+      <img src="images/hero-conference.jpg" alt="컨퍼런스 사진">
+      <div class="label"><h2>컨퍼런스</h2><p>행사 · 강연 · 현장 스케치</p></div>
+    </a>
+  </div>
+
+  <section class="section">
+    <p class="section-label">최근 작업</p>
+    <div class="cards">
+      <a href="conference.html#event-a">
+        <div class="thumb"><img src="images/conference/event-a/cover.jpg" alt="행사 이름 A"></div>
+        <h3>행사 이름 A</h3>
+        <p class="muted">컨퍼런스 · 2026.11</p>
+      </a>
+      <a href="portrait.html">
+        <div class="thumb"><img src="images/portrait/p01.jpg" alt="프로필 촬영"></div>
+        <h3>프로필 촬영</h3>
+        <p class="muted">인물 · 2026.10</p>
+      </a>
+      <a href="conference.html#event-b">
+        <div class="thumb"><img src="images/conference/event-b/cover.jpg" alt="행사 이름 B"></div>
+        <h3>행사 이름 B</h3>
+        <p class="muted">컨퍼런스 · 2026.09</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="section">
+    <p class="section-label">함께한 곳</p>
+    <div class="clients">
+      <span>고객사 1</span><span>고객사 2</span><span>고객사 3</span><span>고객사 4</span>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <p class="section-label">소개</p>
+    <div class="about">
+      <div class="face"><img src="images/me.jpg" alt="작가 사진"></div>
+      <p>인물과 행사를 촬영하는 사진가입니다. 한 사람의 표정부터 수백 명이 모인 현장까지, 그 자리의 분위기를 그대로 기록합니다.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div>
+      <h2>촬영 문의</h2>
+      <p class="muted">name@email.com · 인스타그램 @your_id</p>
+    </div>
+    <a class="btn" href="mailto:name@email.com">메일 보내기</a>
+  </section>
+
+  <footer>© <span id="year"></span> 작가 이름. 모든 사진의 무단 사용을 금합니다.</footer>
+</div>
+<script src="script.js"></script>
 </body>
 </html>
